@@ -2,115 +2,64 @@
 
 # TzModeler
 
-**A free viewer for Trainz models · Бесплатный просмотрщик моделей Trainz · Безкоштовний переглядач моделей Trainz**
+**A free viewer and editor for Trainz models**
 
 **Wooden Gear Studio** · Windows x64 · no installation · beta
 
-### [⬇ Download 0.7.1-beta · Скачать · Завантажити](https://github.com/WoodenGearDev/TzModeler/releases)
-
-[English](#english) · [Русский](#русский) · [Українська](#українська)
+### [⬇ Download 0.8.0-beta](https://github.com/WoodenGearDev/TzModeler/releases)
 
 </div>
 
 ---
 
-## English
+Open Trainz models, look at them from every side, check textures and materials, play animations and assemble a whole asset from its `config.txt` — and now create and edit assets too. Unzip and run: no installation, Blender, Python or .NET needed.
 
-Open Trainz models, look at them from every side, check textures and materials, play animations and assemble a whole asset from its `config.txt`. Unzip and run: no installation, Blender, Python or .NET needed.
+> ⚠ **Back up your files first.** Editing, conversion and asset creation are test features. Make a copy of every file you plan to change: you are responsible for your own files.
 
 ### Models and assets
-- Opens `.im`, `.trainzmesh` and `.lm` / `.lm.txt`: a single file or a whole folder, also by drag and drop. Opening one model file opens the whole asset it belongs to.
+- Opens `.im`, `.pm`, `.trainzmesh` and `.lm` / `.lm.txt`: a single file or a whole folder, also by drag and drop. Opening one model file opens the whole asset it belongs to.
 - Switches levels of detail (LOD).
 - Shows bones and attachment points, with highlighting and point coordinates.
-- Trainz content folder: asset search by KUID, dependencies window, `config.txt` viewer, assembling composite models from the mesh-table, sorting by type, script and build. Works with assets in the Trainz `editing` folder; installed and packaged content is not read.
+- Trainz content folder: asset search by KUID, favourites, dependencies window, `config.txt` viewer, assembling composite models from the mesh-table, sorting by type, script and build. Works with assets in the Trainz `editing` folder; installed and packaged content is not read.
+- Consist assembly: coupling sections by couplers, gaps and moving vehicles.
+
+### Creating and editing (test)
+- **New asset from FBX:** a ready asset folder with config, `.trainzmesh`, textures and animation — objects, cars and locomotives.
+- **Conversion** of `.im`, `.pm` and FBX to `.trainzmesh`, sent to the Trainz editing folder.
+- **Validation, installation and packing to `.cdp`** in one window.
+- **Attachment point editor:** pick a point on the model, move and rotate it in the scene; renaming updates the config and other LODs.
+- **Material editor:** opacity, specular and emission with preview; renaming a material across all models of an asset.
+- **Asset backups** with an edit log and restore of the original files.
 
 ### Animations
-- Plays Trainz animations (`.kin`): doors, fans, bogeys, pantographs; play, reverse, loop and ping-pong, speed and frame rate.
-- Skinned `.im` models animate too.
+- Plays Trainz animations (`.kin`): doors, fans, bogies, pantographs; play, reverse, loop and ping-pong, speed and frame rate.
+- Skinned models animate too.
 - A `.kin` frame editor and a safe `config.txt` editor with a draft preview and automatic backup.
 
 ### Textures and materials
-- Texture viewer with RGB / R / G / B / A channels and binary `.texture` support (DXT1, DXT5).
+- Texture viewer with RGB / R / G / B / A channels and binary `.texture` support; export to PNG / TGA and replace from a folder.
 - **UV layout view:** hover over the layout to highlight the matching part of the model, click to keep the selection, press C to fly the camera to it.
-- Lighting, normal maps, PBR, SSAO, shadows, sky, anisotropic filtering, antialiasing, wireframe, grid and field of view.
+- Lighting, normal maps, PBR, SSAO, shadows, anisotropic filtering, antialiasing (SMAA, MSAA), wireframe, orthographic view and field of view.
+- Trainz ground materials: seasonal variants, relief and material maps.
 
-### Screenshots
-- Photo session mode: your own background, transparent background, ×1–×3 scale, exact size in pixels (F12).
+### Scene and screenshots
+- Sky with clouds and time of day, terrain, gravel, 3D grass and a reflective studio floor.
+- Photo session mode (F12): your own or transparent background, high resolution, GIF with a camera orbit, icons and previews for Trainz.
 
 ### Interface
-- Four themes and three languages (Russian, Ukrainian, English).
+- Four themes and three languages (English, Ukrainian, Russian).
 - Right mouse button: rotate · wheel: zoom · wheel button or Shift + right button: pan · **C**: centre · **Tab**: hide the list · **F11**: full screen.
 
-> **Beta:** bugs are possible. Editing and saving models and the `.pm` format are not supported yet. Windows SmartScreen may warn about an unsigned app. License: see `LICENSE.txt`.
-
----
-
-## Русский
-
-Открывайте модели Trainz, рассматривайте их со всех сторон, проверяйте текстуры и материалы, запускайте анимации и собирайте целый ассет по его `config.txt`. Распакуйте и запустите: установка, Blender, Python и .NET не нужны.
-
-### Модели и ассеты
-- Открывает `.im`, `.trainzmesh` и `.lm` / `.lm.txt`: один файл или папку целиком, в том числе перетаскиванием. Открытие одного файла модели открывает весь ассет, которому он принадлежит.
-- Переключает уровни детализации (LOD).
-- Показывает кости и точки привязки, с подсветкой и координатами точек.
-- Папка контента Trainz: поиск ассетов по KUID, окно зависимостей, просмотр `config.txt`, сборка составных моделей по mesh-table, сортировка по типу, скрипту и билду. Работает с ассетами из папки `editing`; установленный и упакованный контент не читается.
-
-### Анимации
-- Воспроизводит анимации Trainz (`.kin`): двери, вентиляторы, тележки, пантографы; вперёд, назад, повтор и «туда-обратно», скорость и частота кадров.
-- Анимируются и модели `.im` со скиннингом.
-- Редактор кадров `.kin` и безопасный редактор `config.txt` с черновым просмотром и автоматической копией.
-
-### Текстуры и материалы
-- Просмотр текстур по каналам RGB / R / G / B / A, чтение двоичных `.texture` (DXT1, DXT5).
-- **Развёртка UV:** наведите на неё — подсветится соответствующая часть модели, щелчок сохраняет выделение, клавиша C подводит камеру.
-- Освещение, рельеф, PBR, SSAO, тени, небо, анизотропная фильтрация, сглаживание, каркас, сетка и угол обзора.
-
-### Снимки
-- Режим «Фотосессия»: свой фон, прозрачный фон, масштаб ×1–×3, точный размер в пикселях (F12).
-
-### Интерфейс
-- Четыре темы и три языка (русский, украинский, английский).
-- Правая кнопка мыши — вращение · колёсико — масштаб · колёсико зажатое или Shift + правая — сдвиг · **C** — центрирование · **Tab** — спрятать список · **F11** — полный экран.
-
-> **Бета-версия:** возможны ошибки. Редактирование и сохранение моделей и формат `.pm` пока не поддерживаются. Windows SmartScreen может предупредить о неподписанной программе. Лицензия — в `LICENSE.txt`.
-
----
-
-## Українська
-
-Відкривайте моделі Trainz, розглядайте їх з усіх боків, перевіряйте текстури й матеріали, запускайте анімації та збирайте цілий ресурс за його `config.txt`. Розпакуйте й запустіть: установлення, Blender, Python і .NET не потрібні.
-
-### Моделі та ресурси
-- Відкриває `.im`, `.trainzmesh` і `.lm` / `.lm.txt`: один файл або теку цілком, зокрема перетягуванням. Відкриття одного файлу моделі відкриває весь ресурс, якому він належить.
-- Перемикає рівні деталізації (LOD).
-- Показує кістки й точки кріплення, з підсвічуванням і координатами точок.
-- Тека контенту Trainz: пошук ресурсів за KUID, вікно залежностей, перегляд `config.txt`, збирання складених моделей за mesh-table, сортування за типом, скриптом і білдом. Працює з ресурсами з теки `editing`; встановлений і запакований контент не читається.
-
-### Анімації
-- Відтворює анімації Trainz (`.kin`): двері, вентилятори, візки, пантографи; уперед, назад, повтор і «туди-назад», швидкість і частота кадрів.
-- Анімуються й моделі `.im` зі скінінгом.
-- Редактор кадрів `.kin` і безпечний редактор `config.txt` з чорновим переглядом та автоматичною копією.
-
-### Текстури та матеріали
-- Перегляд текстур за каналами RGB / R / G / B / A, читання двійкових `.texture` (DXT1, DXT5).
-- **Розгортка UV:** наведіть на неї — підсвітиться відповідна частина моделі, клацання зберігає виділення, клавіша C підводить камеру.
-- Освітлення, рельєф, PBR, SSAO, тіні, небо, анізотропна фільтрація, згладжування, каркас, сітка та кут огляду.
-
-### Знімки
-- Режим «Фотосесія»: власне тло, прозоре тло, масштаб ×1–×3, точний розмір у пікселях (F12).
-
-### Інтерфейс
-- Чотири теми й три мови (російська, українська, англійська).
-- Права кнопка миші — обертання · коліщатко — масштаб · коліщатко натиснуте або Shift + права — зсув · **C** — центрування · **Tab** — сховати список · **F11** — повний екран.
-
-> **Бета-версія:** можливі помилки. Редагування й збереження моделей та формат `.pm` поки не підтримуються. Windows SmartScreen може попередити про непідписану програму. Ліцензія — у `LICENSE.txt`.
+> **Beta:** bugs are possible. Creating, converting and editing are test features; `.pm` files are not edited directly. Windows SmartScreen may warn about an unsigned app. License: see `LICENSE.txt`.
 
 ---
 
 <div align="center">
 
-**Wooden Gear Studio** · [woodgeardev.com](https://woodgeardev.com/) · woodengeardev@proton.me · Discord: [koledzheo](https://discord.com/users/288650612051017730)
+**Wooden Gear Studio** · [Feedback board](https://woodgeardev.com/board) · woodengeardev@proton.me · Discord: [koledzheo](https://discord.com/users/288650612051017730)
 
-Support the project / Поддержать проект / Підтримати проект: [ko-fi.com/woodengeardev](https://ko-fi.com/woodengeardev)
+Bugs, ideas and questions — on the [feedback board](https://woodgeardev.com/board). Vote for the ideas you want most: you decide what comes first.
+
+Support the project: [ko-fi.com/woodengeardev](https://ko-fi.com/woodengeardev)
 
 </div>
