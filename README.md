@@ -6,7 +6,7 @@
 
 **Wooden Gear Studio** · Windows x64 · no installation · beta
 
-### [⬇ Download 0.8.0-beta](https://github.com/WoodenGearDev/TzModeler/releases)
+### [⬇ Download 0.8.1-beta](https://github.com/WoodenGearDev/TzModeler/releases)
 
 </div>
 
